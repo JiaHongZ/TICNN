@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the published paper below."
+type: software
+title: "TICNN research code"
+repository-code: "https://github.com/JiaHongZ/TICNN"
+authors:
+  - family-names: "Zhang"
+    given-names: "Jiahong"
+  - family-names: "Li"
+    given-names: "Guoqi"
+  - family-names: "Su"
+    given-names: "Qiaoyi"
+  - family-names: "Cao"
+    given-names: "Lihong"
+  - family-names: "Tian"
+    given-names: "Yonghong"
+  - family-names: "Xu"
+    given-names: "Bo"
+preferred-citation:
+  type: article
+  title: "Enabling scale and rotation invariance in convolutional neural networks with retina like transformation"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Li"
+      given-names: "Guoqi"
+    - family-names: "Su"
+      given-names: "Qiaoyi"
+    - family-names: "Cao"
+      given-names: "Lihong"
+    - family-names: "Tian"
+      given-names: "Yonghong"
+    - family-names: "Xu"
+      given-names: "Bo"
+  journal: "Neural Networks"
+  doi: "10.1016/j.neunet.2025.107395"
+  url: "https://doi.org/10.1016/j.neunet.2025.107395"
+  year: 2025
