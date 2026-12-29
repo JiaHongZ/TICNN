@@ -1,5 +1,13 @@
 # TICNN
 
+> **Paper:** [Enabling scale and rotation invariance in convolutional neural networks with retina like transformation](https://doi.org/10.1016/j.neunet.2025.107395) · **DOI:** [10.1016/j.neunet.2025.107395](https://doi.org/10.1016/j.neunet.2025.107395) · **Journal:** Neural Networks (2025)
+
+Research implementation of transformation-invariant convolutional neural networks (TICNN) with retina-like transformation, transformation-aware neural networks and reference-based training for scale and rotation invariance.
+
+**Research topics:** scale invariance; rotation invariance; retina-like transformation; transformation-aware neural networks; brain-inspired computer vision.
+
+**Citation:** See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and the canonical published article DOI.
+
 The code of paper “Enabling Scale and Rotation Invariance in Convolutional Neural Networks with Retina Like Transformation”
 
 This paper has been accepted by Neural Networks, and the code is now releasing gradually.
@@ -75,3 +83,4 @@ Please cite the following paper if you use this code in your research:
   year={2025},
   publisher={Elsevier}
 }
+```
